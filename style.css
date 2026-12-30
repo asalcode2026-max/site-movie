@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+
+.header {
+  height: 55px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #080808;
+  position: relative;
+  z-index: 2;
+}
+
+.header img {
+    width: 85px;
+    height: auto;
+    object-fit: contain;
+}
+
+.search-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #1A1A1A;
+  border-radius: 5px;
+  /* overflow: hidden; */
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+.search-btn {
+  background: transparent;
+  border: none;
+  padding: 8px 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.genre-select {
+  background: transparent;
+  color: white;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 8px;
+  font-size: 13px;
+}
+
+.genre-select option {
+  background: #222;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 360px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 40px 6%;
+  background:
+    linear-gradient(to right, rgba(0,0,0,.65), transparent 80%),
+    linear-gradient(to top, #000, transparent 45%),
+    #65320b;
+}
+
+.hero-content {
+  max-width: 300px;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.hero-genres {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.hero-genres span {
+  border: 1px solid #777;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 10px;
+}
+
+.hero-content p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  color: #ddd;
+}
+
+.hero-content strong {
+  font-size: 11px;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+}
+
+.slider-dots span {
+  width: 6px;
+  height: 6px;
+  background: #777;
+  border-radius: 50%;
+}
+
+.slider-dots .active {
+  background: white;
+}
+
+/* MOVIE GRID */
+.movies-section {
+  padding: 25px 4%;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+}
+
+/* MOVIE CARD */
+.movie-card {
+  background: #1c1c1c;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.movie-card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-info {
+  padding: 10px;
+}
+
+.movie-info h3 {
+  font-size: 13px;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.movie-genre {
+  font-size: 10px;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+.movie-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.movie-rating {
+  color: #f5c518;
+  font-size: 11px;
+}
+
+.view-info {
+  background: #252e38;
+  color: #5799d5;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 9px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 35px 0;
+}
+
+.pagination button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  background: #171717;
+  cursor: pointer;
+}
+
+.pagination .current-page {
+  background: #f5c518;
+  color: #000;
+  width: 36px;
+  height: 36px;
+  font-weight: bold;
+}
+
+.pagination span {
+  color: #aaa;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 10px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .header {
+    padding: 0 3%;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .search-box {
+    min-width: 0;
+  }
+
+  .genre-select {
+    font-size: 11px;
+  }
+
+  .hero {
+    height: 280px;
+    padding: 25px 5%;
+  }
+
+  .hero-content h1 {
+    font-size: 23px;
+  }
+
+  .movies-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
